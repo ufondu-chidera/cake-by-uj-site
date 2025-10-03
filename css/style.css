@@ -217,3 +217,43 @@ button:hover {
   border-radius: 10px;
   overflow: hidden;
 }
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, 1fr); /* 2 images per row on tablets */
+    gap: 10px;
+  }
+
+  .about, .contact {
+    padding: 30px 5%;
+    text-align: left; /* easier to read on small screens */
+  }
+
+  .about-img {
+    width: 70%;
+    max-width: 180px;
+  }
+}
+
+@media (max-width: 480px) {
+  .gallery {
+    grid-template-columns: 1fr; /* 1 image per row on small phones */
+  }
+
+  nav ul {
+    font-size: 0.9rem;
+  }
+
+  .order-btn-fixed {
+    padding: 12px 18px;
+    font-size: 0.9rem;
+    bottom: 15px;
+    right: 15px;
+  }
+}
